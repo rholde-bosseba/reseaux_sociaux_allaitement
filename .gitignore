@@ -1,0 +1,21 @@
+# Fichiers Word (le rapport est publié en PDF)
+*.docx
+*.doc
+
+# Fichiers temporaires Office
+~$*
+
+# Caches Python et Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Données : contiennent des pseudonymes d'utilisateurs, à ne pas republier
+Allaitement_3mois_corrige.xlsx
+data/*.xlsx
+
+# Les PDF restent suivis
+!*.pdf
